@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>index</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="index_files/libs/clipboard/clipboard.min.js"></script>
+<script src="index_files/libs/quarto-html/quarto.js" type="module"></script>
+<script src="index_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="index_files/libs/quarto-html/popper.min.js"></script>
+<script src="index_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="index_files/libs/quarto-html/anchor.min.js"></script>
+<link href="index_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="index_files/libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="index_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="index_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="index_files/libs/bootstrap/bootstrap-efbb37e9afcc02144ebbc7afd12a776f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+
+
+</head>
+
+<body class="fullcontent quarto-light">
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+
+<main class="content" id="quarto-document-content">
+
+
+
+
+<section id="introducción-a-la-ia-agéntica-con-herramientas-de-código-abierto" class="level1">
+<h1>Introducción a la IA Agéntica con Herramientas de Código Abierto</h1>
+<p><strong>Programa del curso</strong></p>
+<hr>
+<section id="información-general-y-objetivos-de-aprendizaje" class="level2">
+<h2 class="anchored" data-anchor-id="información-general-y-objetivos-de-aprendizaje">1. Información General y Objetivos de Aprendizaje</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Nombre del curso</strong></td>
+<td>Introducción a la IA Agéntica con Herramientas de Código Abierto</td>
+</tr>
+<tr class="even">
+<td><strong>Duración</strong></td>
+<td>3 semanas · 24 horas totales (4 h de clase presencial/laboratorio + 4 h de trabajo autónomo por semana)</td>
+</tr>
+<tr class="odd">
+<td><strong>Dirigido a</strong></td>
+<td>Estudiantes de la Licenciatura en Estadística (principalmente) y carreras STEM afines (Ciencia de Datos, Computación, Matemáticas)</td>
+</tr>
+<tr class="even">
+<td><strong>Modalidad de evaluación</strong></td>
+<td>Desarrollo incremental de un mini-proyecto agéntico de código abierto; sin exámenes teóricos tradicionales</td>
+</tr>
+</tbody>
+</table>
+<section id="resumen-y-justificación-desde-la-ciencia-abierta" class="level3">
+<h3 class="anchored" data-anchor-id="resumen-y-justificación-desde-la-ciencia-abierta">Resumen y justificación desde la Ciencia Abierta</h3>
+<p>La llegada de los sistemas agénticos basados en Modelos de Lenguaje (LLMs) marca un cambio de paradigma: se pasa de la generación pasiva de texto a sistemas autónomos capaces de razonar, planificar y ejecutar herramientas en bucles cerrados. Para la comunidad estadística y científica, adoptar este avance desde una postura de <strong>activismo de código abierto</strong> es crucial: los modelos comerciales cerrados operan como cajas negras cuyas arquitecturas, sesgos y pesos cambian sin previo aviso, lo que erosiona la reproducibilidad científica.</p>
+<p>Este curso intensivo trata a los LLMs como <strong>sistemas estocásticos</strong> cuyos outputs presentan distribuciones de probabilidad medibles, controlables y evaluables cuantitativamente. Utilizando exclusivamente <em>open weights</em> y <em>open source</em>, y bajo los principios de transparencia, trazabilidad y reproducibilidad total, los estudiantes diseñarán, implementarán y evaluarán flujos agénticos soberanos aplicados a tareas de análisis estadístico y científico de datos.</p>
+</section>
+<section id="objetivos-de-aprendizaje" class="level3">
+<h3 class="anchored" data-anchor-id="objetivos-de-aprendizaje">Objetivos de Aprendizaje</h3>
+<p>Al finalizar el curso, el estudiante será capaz de:</p>
+<ol type="1">
+<li><strong>Autonomía tecnológica y reproducibilidad verificable.</strong> Desplegar, cuantizar y ejecutar LLMs de código abierto de forma local en hardware restringido, eliminando la dependencia de APIs comerciales cerradas, y diseñar experimentos donde cada ejecución quede controlada por semillas, <em>environment locks</em> y metadatos que permitan a un tercero replicar los resultados exactos.</li>
+<li><strong>Diseño estadístico de sistemas agénticos.</strong> Modelar el flujo de razonamiento de un agente (patrones ReAct, planificación, memoria y colaboración multi-agente) controlando las variables de aleatoriedad inherentes al muestreo probabilístico del modelo (temperatura, top-p, top-k).</li>
+<li><strong>Evaluación científica y reproducibilidad cuantitativa.</strong> Implementar metodologías de <em>benchmarking</em> y técnicas de muestreo estadístico (Bootstrap, Self-Consistency) para medir el rendimiento, la varianza y la tasa de alucinación de un agente con un nivel de confianza estadística dado.</li>
+</ol>
+<hr>
+</section>
+</section>
+<section id="stack-tecnológico-sugerido" class="level2">
+<h2 class="anchored" data-anchor-id="stack-tecnológico-sugerido">2. Stack Tecnológico Sugerido</h2>
+<p>Todo el ecosistema del curso se basa en herramientas libres, ejecutables localmente o en capas gratuitas de cómputo en la nube, para que cualquier estudiante pueda replicarlo sin presupuesto corporativo.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Categoría</th>
+<th>Herramientas / Modelos (100% Open Source / Open Weights)</th>
+<th>Propósito</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Inferencia local</strong></td>
+<td><strong>Ollama</strong>, <code>llama.cpp</code></td>
+<td>Servir modelos localmente vía API REST compatible con OpenAI, sin conexión a internet</td>
+</tr>
+<tr class="even">
+<td><strong>Modelos base</strong> <em>(ver detalle y justificación en 2.1)</em></td>
+<td><strong>Qwen3</strong> (8B / 4B / 1.7B), <strong>DeepSeek-R1-Distill-Qwen-7B</strong>, <strong>Phi-4</strong> (14B), <strong>Mistral Small 3.1</strong> (24B)</td>
+<td>Motor de razonamiento y <em>tool calling</em> del agente</td>
+</tr>
+<tr class="odd">
+<td><strong>Orquestación de agentes</strong></td>
+<td><strong>LangGraph</strong> (control explícito de estados lineales y cíclicos), <strong>CrewAI</strong> (abstracciones multi-agente basadas en roles), <strong>AG2</strong> (continuación comunitaria de AutoGen, conversación multi-agente)</td>
+<td>Diseño de flujos ReAct, grafos de estado y sistemas multi-agente</td>
+</tr>
+<tr class="even">
+<td><strong>Inferencia y tokenización</strong></td>
+<td>Hugging Face <code>transformers</code>, <code>accelerate</code>, <code>bitsandbytes</code></td>
+<td>Carga de modelos, cuantización, análisis de probabilidades y <em>logprobs</em></td>
+</tr>
+<tr class="odd">
+<td><strong>Herramientas para agentes</strong></td>
+<td>Python REPL, calculadora simbólica, lector CSV con <code>pandas</code>, búsqueda web con <code>duckduckgo-search</code> (MIT)</td>
+<td>Ampliación de las capacidades del agente</td>
+</tr>
+<tr class="even">
+<td><strong>Métricas y análisis</strong></td>
+<td><code>scipy</code>, <code>numpy</code>, <code>pandas</code>, <code>scikit-learn</code>, <code>ragas</code> (evaluación de agentes/RAG), <code>bootstrapped</code> (intervalos de confianza)</td>
+<td>Cálculo de IC, exactitud, F1 y métricas de fidelidad</td>
+</tr>
+<tr class="odd">
+<td><strong>Seguimiento experimental</strong></td>
+<td><code>mlflow</code> o archivos JSON estructurados + <code>git</code></td>
+<td>Registro de hiperparámetros, semillas y resultados</td>
+</tr>
+<tr class="even">
+<td><strong>Demo y despliegue</strong></td>
+<td>Gradio</td>
+<td>Interfaces web locales para prototipos</td>
+</tr>
+<tr class="odd">
+<td><strong>Entorno de desarrollo</strong></td>
+<td>Python 3.11+, Jupyter Notebooks, VS Code, Google Colab (GPU T4 gratuita)</td>
+<td>Desarrollo sin coste de infraestructura</td>
+</tr>
+<tr class="even">
+<td><strong>Infraestructura abierta</strong></td>
+<td>Repositorios de Hugging Face (Datasets y Spaces), GitHub</td>
+<td>Control de versiones científico y distribución abierta</td>
+</tr>
+</tbody>
+</table>
+<section id="modelos-base-recomendados-actualizado-a-julio-de-2026" class="level3">
+<h3 class="anchored" data-anchor-id="modelos-base-recomendados-actualizado-a-julio-de-2026">2.1 Modelos base recomendados (actualizado a julio de 2026)</h3>
+<blockquote class="blockquote">
+<p>El ecosistema de modelos abiertos evoluciona muy rápido: se recomienda verificar la <a href="https://ollama.com/library">librería de Ollama</a> y el <a href="https://huggingface.co/models">Hub de Hugging Face</a> antes de cada cohorte, ya que estas referencias pueden quedar desactualizadas en pocos meses.</p>
+</blockquote>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Rol en el curso</th>
+<th>Modelo</th>
+<th>Tamaño</th>
+<th>Licencia</th>
+<th>Repo Hugging Face</th>
+<th>Comando Ollama</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Motor principal del agente</strong></td>
+<td>Qwen3</td>
+<td>8B</td>
+<td>Apache 2.0</td>
+<td><code>Qwen/Qwen3-8B</code></td>
+<td><code>ollama pull qwen3:8b</code></td>
+</tr>
+<tr class="even">
+<td><strong>Alternativa para hardware muy limitado</strong> (portátiles sin GPU dedicada)</td>
+<td>Qwen3</td>
+<td>4B / 1.7B</td>
+<td>Apache 2.0</td>
+<td><code>Qwen/Qwen3-4B</code>, <code>Qwen/Qwen3-1.7B</code></td>
+<td><code>ollama pull qwen3:4b</code></td>
+</tr>
+<tr class="odd">
+<td><strong>Especialista en razonamiento y matemáticas</strong> (Self-Consistency, Semana 3)</td>
+<td>DeepSeek-R1-Distill-Qwen</td>
+<td>7B</td>
+<td>MIT</td>
+<td><code>deepseek-ai/DeepSeek-R1-Distill-Qwen-7B</code></td>
+<td><code>ollama pull deepseek-r1:7b</code></td>
+</tr>
+<tr class="even">
+<td><strong>Modelo “Juez” independiente</strong> (evita sesgo de autoevaluación al validar al agente principal)</td>
+<td>Phi-4</td>
+<td>14B</td>
+<td>MIT</td>
+<td><code>microsoft/phi-4</code></td>
+<td><code>ollama pull phi4</code></td>
+</tr>
+<tr class="odd">
+<td><strong>Opción de mayor calidad / soberanía de datos</strong> (equipos con ≥16 GB VRAM)</td>
+<td>Mistral Small 3.1</td>
+<td>24B</td>
+<td>Apache 2.0</td>
+<td><code>mistralai</code> (org en HF)</td>
+<td><code>ollama pull mistral-small3.1</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Justificación de la elección:</strong> Qwen3 se prioriza como modelo principal por su fiabilidad de <em>tool calling</em> nativo (probado específicamente en flujos LangGraph/CrewAI) y su huella reducida en Q4_K_M (~5 GB), lo que lo hace viable en el hardware restringido típico de un laboratorio universitario. DeepSeek-R1-Distill y Phi-4 se incorporan para las semanas de evaluación estadística: el primero por su desempeño superior en tareas matemáticas al usarse con <em>Self-Consistency</em>, y el segundo como “juez” de una familia de modelos distinta a la del agente evaluado, evitando el sesgo de que un modelo se autoevalúe. Todas las licencias (Apache 2.0 / MIT) son compatibles con el requisito de activismo de código abierto del curso.</p>
+<hr>
+</section>
+</section>
+<section id="cronograma-detallado-semana-a-semana" class="level2">
+<h2 class="anchored" data-anchor-id="cronograma-detallado-semana-a-semana">3. Cronograma Detallado Semana a Semana</h2>
+<section id="semana-1-llms-locales-como-motores-estocásticos-y-primeros-pasos-con-herramientas-react" class="level3">
+<h3 class="anchored" data-anchor-id="semana-1-llms-locales-como-motores-estocásticos-y-primeros-pasos-con-herramientas-react">Semana 1: LLMs Locales como Motores Estocásticos y Primeros Pasos con Herramientas (ReAct)</h3>
+<p><strong>Tema central:</strong> El LLM como motor estocástico de predicción de tokens. Arquitectura Transformer y tokenización. Control de hiperparámetros probabilísticos (temperatura, top-p, top-k) e interpretación de <code>logprobs</code>/entropía como medida de incertidumbre. El patrón <em>Reasoning and Acting</em> (ReAct) y la filosofía de <em>tool-augmented LLMs</em>.</p>
+<p><strong>Desglose de las 4 horas de clase</strong></p>
+<ul>
+<li><strong>Hora 1 — Teoría interactiva:</strong> de la distribución de probabilidad de tokens al agente autónomo. Demostración en vivo de la naturaleza estocástica (mismo <em>prompt</em>, distintas salidas) y del rol del muestreador y sus hiperparámetros.</li>
+<li><strong>Hora 2 — Laboratorio guiado:</strong> instalación de Ollama y descarga de los modelos base (Qwen3 8B como principal). Ejecución de <em>prompts</em> idénticos con distintas semillas y temperaturas; recolección de las secuencias generadas en un DataFrame para su análisis posterior.</li>
+<li><strong>Hora 3 — Teoría:</strong> <em>function calling</em> y formato JSON estructurado. Introducción a LangGraph (estados, nodos, bordes) y al bucle Pensamiento → Acción → Observación. Manejo determinista de errores de <em>parsing</em>.</li>
+<li><strong>Hora 4 — Laboratorio guiado:</strong> construcción de un agente ReAct desde cero (sin <em>frameworks</em>), conectando el modelo local a funciones matemáticas básicas creadas en clase; luego su equivalente mínimo en LangGraph con una herramienta de calculadora.</li>
+</ul>
+<p><strong>Desglose de las 4 horas de trabajo autónomo</strong></p>
+<ul>
+<li><em>Lectura obligatoria:</em> Yao, S., et al.&nbsp;(2022). <em>“ReAct: Synergizing Reasoning and Acting in Language Models”</em> (arXiv, acceso abierto).</li>
+<li><em>Actividad práctica reproducible:</em>
+<ol type="1">
+<li>Desarrollar un script en Python que ejecute un agente capaz de resolver problemas estadísticos usando funciones de <code>scipy.stats</code> como herramientas.</li>
+<li>Correr el mismo <em>prompt</em> 20 veces a temperatura T = 0.0 y 20 veces a T = 0.8, fijando una semilla global y documentando cómo afecta (o no) a la reproducibilidad de la salida.</li>
+<li>Registrar el <em>digest</em> SHA256 exacto del modelo y del build de Ollama utilizados.</li>
+</ol></li>
+<li><em>Entregable:</em> Repositorio de GitHub con el código, el archivo <code>pyproject.toml</code> congelado y un breve análisis estadístico (con <code>pandas</code>) de la varianza en las respuestas del agente según la temperatura.</li>
+</ul>
+<p><strong>Enfoque de Ciencia Abierta:</strong> <em>Cuantificación de la incertidumbre y reproducibilidad estricta.</em> Cada estudiante documenta en su repositorio el <em>lock file</em> del entorno, la semilla fijada y el <em>digest</em> del modelo, mostrando cómo la aleatoriedad del muestreo de tokens afecta la toma de decisiones del agente.</p>
+<hr>
+</section>
+<section id="semana-2-sistemas-multi-agente-gestión-de-estados-gráficos-y-evaluación-cuantitativa" class="level3">
+<h3 class="anchored" data-anchor-id="semana-2-sistemas-multi-agente-gestión-de-estados-gráficos-y-evaluación-cuantitativa">Semana 2: Sistemas Multi-Agente, Gestión de Estados Gráficos y Evaluación Cuantitativa</h3>
+<p><strong>Tema central:</strong> Teoría de grafos aplicada a la IA (DAGs y ciclos de retroalimentación). Bucle ReAct en profundidad y estrategias avanzadas (<em>Plan-and-Solve</em>, <em>Reflexion</em>, memoria a largo plazo). Colaboración multi-agente: coordinación jerárquica vs.&nbsp;coreografía descentralizada; el consenso como inferencia estadística. Diseño de <em>benchmarks</em> de agentes y métricas de evaluación (tasa de éxito, exactitud, eficiencia).</p>
+<p><strong>Desglose de las 4 horas de clase</strong></p>
+<ul>
+<li><strong>Hora 1 — Teoría:</strong> grafos dirigidos acíclicos y ciclos en sistemas multi-agente. Esquema de trazabilidad (registro en JSON) de cada paso del bucle ReAct.</li>
+<li><strong>Hora 2 — Teoría y taller de diseño:</strong> introducción a <em>benchmarks</em> de agentes (GAIA, AgentBench adaptado a entornos abiertos). Diseño colectivo de un mini-<em>benchmark</em> de 5 tareas de análisis estadístico, con respuestas de referencia (<em>ground truth</em>) deterministas.</li>
+<li><strong>Hora 3 — Laboratorio guiado:</strong> implementación con <strong>LangGraph</strong> de un sistema de dos agentes — un <em>“Agente Analista de Datos”</em> (genera código estadístico y ejecuta Python REPL/lector de CSV) y un <em>“Agente Crítico/Validador”</em> (revisa el código y la consistencia matemática antes del output final) — sobre las tareas del mini-<em>benchmark</em>.</li>
+<li><strong>Hora 4 — Laboratorio guiado:</strong> incorporación de un segundo esquema de revisión con <strong>AG2</strong> (continuación comunitaria de AutoGen), donde el agente “analista” y un agente “crítico” dialogan hasta converger en una respuesta consensuada; se registra la conversación completa.</li>
+</ul>
+<p><strong>Desglose de las 4 horas de trabajo autónomo</strong></p>
+<ul>
+<li><em>Actividad práctica reproducible:</em>
+<ol type="1">
+<li>Expandir el mini-<em>benchmark</em> de clase a 10 tareas (compartido en un archivo JSON público, con <em>JSON Schema</em> documentado).</li>
+<li>Construir un sistema multi-agente que tome un dataset abierto (Hugging Face Hub, Open-Sci o Kaggle), realice un análisis descriptivo automatizado y guarde gráficos estadísticos reproducibles.</li>
+<li>Ejecutar el agente ReAct sobre las 10 tareas, almacenando cada traza en una carpeta <code>traces/</code> en formato JSON; calcular la tasa de éxito y analizar los errores (¿de herramienta, de razonamiento o de formato?).</li>
+<li>Repetir el experimento con dos semillas distintas para cuantificar la variabilidad del rendimiento.</li>
+</ol></li>
+<li><em>Entregable:</em> Script orquestado ejecutable en un solo comando, con un <code>pyproject.toml</code> estricto que garantice reproducibilidad en otra máquina, más una tabla de éxito por tarea y una discusión cualitativa de los fallos.</li>
+</ul>
+<p><strong>Enfoque de Ciencia Abierta:</strong> <em>Trazabilidad del razonamiento y benchmarking abierto.</em> Se exportan los logs de los estados del grafo en JSON para que cualquier científico pueda auditar los pasos del sistema, y se publica el <em>benchmark</em> construido bajo el principio de que los sistemas de evaluación no deben estar protegidos por barreras comerciales.</p>
+<hr>
+</section>
+<section id="semana-3-reproducibilidad-cuantificación-de-la-incertidumbre-y-proyecto-final" class="level3">
+<h3 class="anchored" data-anchor-id="semana-3-reproducibilidad-cuantificación-de-la-incertidumbre-y-proyecto-final">Semana 3: Reproducibilidad, Cuantificación de la Incertidumbre y Proyecto Final</h3>
+<p><strong>Tema central:</strong> Evaluación estadística formal del rendimiento de agentes: intervalos de confianza <em>bootstrap</em> para la tasa de éxito y pruebas de permutación para comparar dos agentes. Incertidumbre en el razonamiento: <em>Self-Consistency</em> (múltiples ejecuciones y voto mayoritario), calibración de probabilidades y entropía de la secuencia generada. Reproducibilidad total (semillas, <em>checkpoints</em>, licenciamiento abierto) y principios FAIR aplicados a agentes.</p>
+<p><strong>Desglose de las 4 horas de clase</strong></p>
+<ul>
+<li><strong>Hora 1 — Teoría con taller:</strong> métodos de remuestreo para la tasa de éxito; cálculo de IC <em>bootstrap</em> del 95 % con <code>scipy.stats.bootstrap</code>. Comparación de la variabilidad debida a la semilla del modelo vs.&nbsp;la de la herramienta.</li>
+<li><strong>Hora 2 — Teoría y debate:</strong> licencias abiertas y ética de la IA agéntica. Diseño de pruebas de hipótesis para comparar agentes. Estudio de caso sobre transparencia y reproducibilidad en publicaciones científicas.</li>
+<li><strong>Hora 3 — Laboratorio guiado:</strong> creación de un pipeline de evaluación automatizado con un modelo “Juez” local (Phi-4, de una familia distinta al agente evaluado) configurado con métricas estrictas de precisión estadística y fidelidad (<em>groundedness</em>). Se ejecuta el agente de la Semana 2 treinta veces con semillas distintas, se calcula la tasa de éxito promedio y su IC <em>bootstrap</em>, y se implementa <em>Self-Consistency</em> con 5 cadenas de razonamiento (T &gt; 0, voto por la respuesta matemática más frecuente), evaluando su impacto en la reducción del error.</li>
+<li><strong>Hora 4 — Laboratorio guiado:</strong> empaquetado del agente en una aplicación Gradio que carga un CSV y devuelve un análisis estadístico automático (descripción, correlaciones, gráfico), desplegada localmente. Generación de <code>pyproject.toml</code> y, opcionalmente, un <code>Dockerfile</code> básico.</li>
+</ul>
+<p><strong>Desglose de las 4 horas de trabajo autónomo — Mini-proyecto final</strong></p>
+<ul>
+<li><strong>Objetivo:</strong> diseñar y liberar un agente científico de análisis estadístico exploratorio automatizado (por ejemplo, <em>StatAgent-OSS</em>, o un agente que automatice la selección de modelos de regresión / verificación de supuestos estadísticos).</li>
+<li><strong>Requisitos técnicos:</strong>
+<ul>
+<li>Usar exclusivamente los modelos definidos en la sección 2.1 (Qwen3 como motor principal) mediante Ollama y LangGraph.</li>
+<li>El agente debe tener al menos dos herramientas (p.&nbsp;ej. Python REPL y generador de gráficos con <code>matplotlib</code>).</li>
+<li>Debe aceptar una ruta de archivo CSV y producir un <code>informe.md</code> con estadísticas descriptivas, una visualización y una interpretación en lenguaje natural.</li>
+</ul></li>
+<li><strong>Requisitos de evaluación cuantitativa:</strong>
+<ul>
+<li>Construir un conjunto de prueba propio (3-5 CSVs sintéticos, incluidos en el repositorio) con <em>ground truth</em> de los valores descriptivos.</li>
+<li>Ejecutar el agente 20 veces con semillas diferentes y reportar: tasa de éxito, IC <em>bootstrap</em> del 95 % y un histograma de la cantidad de pasos de razonamiento.</li>
+</ul></li>
+<li><strong>Documentación y apertura:</strong>
+<ul>
+<li><code>README.md</code> con instrucciones de instalación, uso y reproducción exacta (incluyendo el <em>digest</em> del modelo).</li>
+<li>Archivo <code>LICENSE</code> (Apache 2.0 o MIT) y, recomendado, <code>CITATION.cff</code>.</li>
+<li>Un <code>paper.md</code> breve (estilo pre-impresión) que describa el diseño del agente, las decisiones de arquitectura, la evaluación y una reflexión sobre la reproducibilidad.</li>
+</ul></li>
+<li><strong>Entrega:</strong> repositorio público de GitHub. Se valora (opcional) la generación de un DOI a través de Zenodo.</li>
+</ul>
+<p><strong>Enfoque de Ciencia Abierta:</strong> el proyecto final se convierte en un artefacto científico abierto — modelo de código, datos de evaluación y resultados auditables. La sesión de cierre incluye una <strong>revisión por pares abierta</strong>: cada estudiante ejecuta el agente de un compañero e intenta reproducir sus métricas usando únicamente su documentación, institucionalizando el <em>logging</em> determinista como práctica estándar.</p>
+<hr>
+</section>
+</section>
+<section id="sistema-de-evaluación-y-entregables" class="level2">
+<h2 class="anchored" data-anchor-id="sistema-de-evaluación-y-entregables">4. Sistema de Evaluación y Entregables</h2>
+<p>La calificación se basa en la progresión desde la experimentación individual hasta la liberación de un producto de IA abierto y reproducible. No hay exámenes teóricos tradicionales: el código ejecutable y su sustento estadístico son la evidencia de aprendizaje.</p>
+<section id="estructura-de-calificación" class="level3">
+<h3 class="anchored" data-anchor-id="estructura-de-calificación">Estructura de calificación</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Componente</th>
+<th>Peso</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Entregable Semana 1</td>
+<td>15 %</td>
+<td>Cuaderno de variabilidad estocástica por temperatura, con registro de semillas y entorno; se evalúa la corrección estadística de los histogramas y la calidad del <code>README.md</code>.</td>
+</tr>
+<tr class="even">
+<td>Entregable Semana 2</td>
+<td>25 %</td>
+<td>Grafo multi-agente reproducible de análisis de datos y mini-<em>benchmark</em>; se valora el rigor en la medición (múltiples semillas, análisis de errores) y la organización del repositorio.</td>
+</tr>
+<tr class="odd">
+<td>Mini-proyecto final</td>
+<td>60 %</td>
+<td>Agente científico completo, documentado y con evaluación estadística (ver rúbrica abajo).</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="rúbrica-del-mini-proyecto-final" class="level3">
+<h3 class="anchored" data-anchor-id="rúbrica-del-mini-proyecto-final">Rúbrica del mini-proyecto final</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Criterio</th>
+<th>Peso</th>
+<th>Qué se evalúa</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Funcionalidad y rigor técnico</strong></td>
+<td>30 %</td>
+<td>Uso correcto de los estados en LangGraph, control preciso de los parámetros de inferencia local, modularidad y manejo adecuado de excepciones cuando el LLM falla.</td>
+</tr>
+<tr class="even">
+<td><strong>Reproducibilidad</strong></td>
+<td>25 %</td>
+<td>Entorno congelado (<code>pyproject.toml</code>/<code>pyproject.toml</code>), semillas documentadas, <em>digest</em> del modelo, ejecución en un solo comando.</td>
+</tr>
+<tr class="odd">
+<td><strong>Evaluación cuantitativa</strong></td>
+<td>25 %</td>
+<td>Calidad de los IC <em>bootstrap</em>, impacto de <em>Self-Consistency</em>, visualizaciones e interpretación de resultados.</td>
+</tr>
+<tr class="even">
+<td><strong>Apertura y activismo de código abierto</strong></td>
+<td>20 %</td>
+<td>Licencia OSI (MIT/Apache 2.0), ausencia total de llamadas a APIs comerciales cerradas, documentación que permita a un tercero clonar y ejecutar el sistema sin costos adicionales, dataset/benchmark publicado.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="requisitos-estrictos-del-entregable-final-checklist" class="level3">
+<h3 class="anchored" data-anchor-id="requisitos-estrictos-del-entregable-final-checklist">Requisitos estrictos del entregable final (checklist)</h3>
+<ol type="1">
+<li><strong>Licencia abierta:</strong> archivo <code>LICENSE</code> bajo MIT o Apache 2.0; se recomienda incluir <code>CITATION.cff</code>.</li>
+<li><strong>Reproducibilidad en un clic:</strong> el <code>README.md</code> debe contener las instrucciones exactas de instalación de Ollama, descarga del modelo específico utilizado (con su <em>digest</em>) y los comandos para correr el agente localmente de inicio a fin.</li>
+<li><strong>Reporte de validación estadística:</strong> un Jupyter Notebook (“ficha técnica” del agente) que demuestre cuantitativamente (gráficas, IC, pruebas estadísticas básicas) la confiabilidad del agente ante fallos o alucinaciones.</li>
+<li><strong><code>paper.md</code>:</strong> descripción breve, estilo pre-impresión, del diseño, la evaluación y la reproducibilidad del agente.</li>
+<li><strong>Conjunto de prueba propio:</strong> CSVs sintéticos o benchmark en JSON con <em>ground truth</em>, incluido y documentado en el repositorio.</li>
+<li><strong>Entrega:</strong> repositorio público de GitHub; DOI vía Zenodo opcional pero recomendado.</li>
+</ol>
+<hr>
+</section>
+</section>
+<section id="cursos-y-talleres-de-acceso-abierto-de-referencia" class="level2">
+<h2 class="anchored" data-anchor-id="cursos-y-talleres-de-acceso-abierto-de-referencia">5. Cursos y Talleres de Acceso Abierto de Referencia</h2>
+<p><strong>Hugging Face AI Agents Course</strong> (<a href="https://huggingface.co/learn/agents-course">huggingface.co/learn/agents-course</a>) — Estándar de oro actual para la enseñanza abierta de agentes: curso interactivo, comunitario y gratuito, construido con <code>smolagents</code> y modelos abiertos (Llama, Mistral, Phi). Su Unidad 2 profundiza en arquitecturas con LangGraph; su Bonus Unit 2 cubre evaluación y observabilidad de agentes, y el proyecto final evalúa agentes contra el <em>benchmark</em> GAIA (Unidad 4), lo cual encaja directamente con el enfoque estadístico de este curso. No profundiza, sin embargo, en tratamiento estadístico de la incertidumbre ni en IC — ese es el aporte diferencial de nuestro programa.</p>
+<p><strong>LangGraph Ollama Tutorial</strong> (repositorio de GitHub por Abhinaav Ramesh) y <strong>LangGraph Academy</strong> (<a href="https://academy.langchain.com/courses/intro-to-langgraph">academy.langchain.com</a>) — Guías “notebook por notebook” y en video para construir sistemas agénticos con <strong>LangGraph + Ollama</strong> y modelos locales, con cero dependencias de la nube: desde el patrón ReAct básico escrito desde cero hasta persistencia de memoria, <em>human-in-the-loop</em>, <em>time travel</em> para depuración y flujos de autorreflexión (<em>Self-RAG</em>, <em>Adaptive RAG</em>).</p>
+<p><strong>Patrones de diseño multi-agente (DeepLearning.AI)</strong> — Curso corto y gratuito que explora patrones de conversación entre agentes, reflexión y <em>nested chat</em>, directamente aplicables a la Semana 2. Las demos originales usaban AutoGen; dado que ese proyecto pasó a modo mantenimiento, se recomienda seguir los patrones con <strong>AG2</strong>, su continuación comunitaria bajo Apache 2.0.</p>
+<p><strong>Guías de inferencia local</strong> (Local AI Master, freeCodeCamp) — Talleres prácticos que cubren la transición de comandos simples en terminal (<code>ollama run</code>) a bucles cerrados en Python con <em>tool calling</em> nativo usando modelos abiertos.</p>
+<p><strong>Comunidad “Open-Source AI Agents”</strong> — Repositorios curados como <em>Awesome-LLM-Agent</em> y talleres de conferencias abiertas (FAccT, SciPy, FOSDEM), fuente de ideas para <em>benchmarks</em> abiertos y diseño de agentes para tareas científicas.</p>
+<hr>
+</section>
+<section id="recursos-fundamentales-del-curso-the-backbone" class="level2">
+<h2 class="anchored" data-anchor-id="recursos-fundamentales-del-curso-the-backbone">6. Recursos Fundamentales del Curso (The Backbone)</h2>
+<section id="a.-papers-científicos-esenciales-lecturas-de-trabajo-autónomo-todos-de-acceso-abierto-en-arxiv" class="level3">
+<h3 class="anchored" data-anchor-id="a.-papers-científicos-esenciales-lecturas-de-trabajo-autónomo-todos-de-acceso-abierto-en-arxiv">A. Papers científicos esenciales (lecturas de trabajo autónomo, todos de acceso abierto en arXiv)</h3>
+<ol type="1">
+<li><strong>Yao, S., et al.&nbsp;(2022).</strong> <em>“ReAct: Synergizing Reasoning and Acting in Language Models.”</em> Paper fundacional del bucle de razonamiento + acción implementado en las semanas 1-2.</li>
+<li><strong>Wang, Y., et al.&nbsp;(2022).</strong> <em>“Self-Consistency Improves Chain of Thought Reasoning in Language Models.”</em> Base para la cuantificación de incertidumbre mediante múltiples muestreos (Semana 3).</li>
+<li><strong>Mialon, G., et al.&nbsp;(2023).</strong> <em>“GAIA: A Benchmark for General AI Assistants.”</em> Metodología para un entorno de pruebas estricto, reproducible y cuantificable (Semana 2).</li>
+<li><strong>Mialon, G., et al.&nbsp;(2023).</strong> <em>“Augmented Language Models: a Survey.”</em> Contextualiza por qué los agentes necesitan herramientas externas y memoria.</li>
+<li><strong>Liu, X., et al.&nbsp;(2023).</strong> <em>“AgentBench: Evaluating LLMs as Agents.”</em> Metodología rigurosa para construir conjuntos de prueba y evaluar agentes (Semana 3).</li>
+<li><strong>Wu, Q., et al.&nbsp;(2024).</strong> <em>“AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation.”</em> Marco conceptual para el diseño de sistemas multi-agente de la Semana 2 (nota: el proyecto original está hoy en modo mantenimiento; su desarrollo activo continúa en <strong>AG2</strong>, bajo gobernanza comunitaria y licencia Apache 2.0).</li>
+<li><strong>Bubeck, S., et al.&nbsp;(2023).</strong> <em>“Sparks of Artificial General Intelligence: Early experiments with GPT-4”</em> (sección sobre <em>tool use</em> y <em>coding</em>). Aunque estudia un modelo cerrado, sus tareas de análisis de datos inspiran el mini-<em>benchmark</em> del curso.</li>
+<li><strong>Documentación de Hugging Face sobre <em>agents</em> y <em>tools</em>.</strong> Introducción pedagógica a la llamada de funciones y <em>token streaming</em>.</li>
+</ol>
+</section>
+<section id="b.-repositorios-de-código-y-frameworks-core" class="level3">
+<h3 class="anchored" data-anchor-id="b.-repositorios-de-código-y-frameworks-core">B. Repositorios de código y frameworks core</h3>
+<ul>
+<li><strong>LangGraph</strong> (<code>langchain-core</code> / <code>langchain-ollama</code>) — Único framework que modela los flujos agénticos como máquinas de estado explícitas, con control determinista de ciclos de retroalimentación. Crucial para la Semana 2.</li>
+<li><strong>Ollama y <code>llama.cpp</code></strong> — Infraestructura base para inferencia local reproducible en CPU o GPUs estándar.</li>
+<li><strong>AG2</strong> (<code>ag2ai/ag2</code>, Apache 2.0) — Continuación comunitaria de AutoGen; notebooks de referencia para patrones de dos agentes (analista + crítico) y <em>GroupChat</em>.</li>
+<li><strong>Ragas</strong> — Framework <em>open source</em> para medir cuantitativamente fidelidad, relevancia y precisión del contexto en agentes, transformando las respuestas en datos analizables estadísticamente (Semana 3).</li>
+<li><strong>MLflow Tracking</strong> — Registro automático de experimentos: semillas, parámetros y métricas.</li>
+<li><strong>Bootstrapped</strong> (<code>facebookincubator/bootstrapped</code>) — Cálculo simple de intervalos de confianza <em>bootstrap</em> sobre métricas de éxito (Semana 3).</li>
+</ul>
+</section>
+<section id="c.-datasets-para-laboratorios" class="level3">
+<h3 class="anchored" data-anchor-id="c.-datasets-para-laboratorios">C. Datasets para laboratorios</h3>
+<ul>
+<li><strong>Hugging Face Datasets</strong> — Se recomienda usar la librería <code>datasets</code> para extraer conjuntos de datos directamente desde el Hub (finanzas, clima, salud pública) y así trabajar sobre entornos de datos reales y abiertos.</li>
+</ul>
+</section>
+<section id="d.-guías-complementarias-sobre-la-filosofía-del-curso" class="level3">
+<h3 class="anchored" data-anchor-id="d.-guías-complementarias-sobre-la-filosofía-del-curso">D. Guías complementarias sobre la filosofía del curso</h3>
+<ul>
+<li><strong>FAIR Principles for Research Software</strong> (Netherlands eScience Center) — Enmarca la exigencia de repositorio público, licencia y <code>CITATION.cff</code>.</li>
+<li><strong>The Turing Way</strong> (<a href="https://the-turing-way.netlify.app">the-turing-way.netlify.app</a>) — Guía comunitaria de ciencia reproducible y abierta; se recomiendan sus capítulos sobre <em>Research Data Management</em> y <em>Reproducible Environments</em>.</li>
+<li><strong>Licenciamiento OSI</strong> (<a href="https://opensource.org/licenses">opensource.org</a>) — Página oficial de la Open Source Initiative para elegir entre MIT y Apache 2.0 y entender sus implicaciones.</li>
+</ul>
+</section>
+</section>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
