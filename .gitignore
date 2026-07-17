@@ -216,3 +216,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Markdown Preview
+*/*_files/
+*_files/
+README.html
+*copy.md
