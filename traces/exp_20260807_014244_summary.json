@@ -1,0 +1,44 @@
+{
+  "experiment_id": "exp_20260807_014244",
+  "benchmark": "Mini-Benchmark de Análisis Estadístico - Taller IA Agéntica 2026",
+  "models": {
+    "analyst": "qwen3:8b",
+    "critic": "qwen3:8b"
+  },
+  "seed": 42,
+  "timestamp": "2026-08-07T01:55:20.872127+00:00",
+  "total_tasks": 5,
+  "approved_tasks": 3,
+  "results": {
+    "task_001": {
+      "task_id": "task_001",
+      "success": true,
+      "trace_file": "exp_20260807_014244_task_001.json",
+      "duration_sec": 37.522908449172974
+    },
+    "task_002": {
+      "task_id": "task_002",
+      "success": true,
+      "trace_file": "exp_20260807_014244_task_002.json",
+      "duration_sec": 233.48381161689758
+    },
+    "task_003": {
+      "task_id": "task_003",
+      "success": true,
+      "trace_file": "exp_20260807_014244_task_003.json",
+      "duration_sec": 116.79735088348389
+    },
+    "task_004": {
+      "task_id": "task_004",
+      "success": false,
+      "trace_file": "exp_20260807_014244_task_004.json",
+      "duration_sec": 216.7456386089325
+    },
+    "task_005": {
+      "task_id": "task_005",
+      "success": false,
+      "trace_file": "exp_20260807_014244_task_005.json",
+      "duration_sec": 152.23332262039185
+    }
+  }
+}
