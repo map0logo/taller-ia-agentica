@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-08-06T21:24:46.499873",
+  "seed": 42,
+  "tasks": {
+    "task_001": {
+      "media": 28.0,
+      "mediana": 28.4,
+      "std": 6.4
+    },
+    "task_002": {
+      "coef_correlacion": -0.93,
+      "p_valor": 0.0,
+      "significativa": true
+    },
+    "task_003": {
+      "region_mayor_media": "Norte"
+    },
+    "task_004": {
+      "t_statistic": 2.32,
+      "p_value": 0.023,
+      "significant": true
+    },
+    "task_005": {
+      "correlacion": -0.57,
+      "estacion_mas_calida": "Verano",
+      "media_temperatura_verano": 30.9
+    }
+  }
+}
