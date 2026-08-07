@@ -1,0 +1,110 @@
+{
+  "benchmark_name": "Mini-Benchmark de Análisis Estadístico - Taller IA Agéntica 2026",
+  "version": "1.0.0",
+  "created": "2026-08-06",
+  "license": "Apache-2.0",
+  "schema_version": "1.0",
+  "tasks": [
+    {
+      "id": "task_001",
+      "title": "Estadísticas descriptivas básicas",
+      "description": "Calcula la media, mediana y desviación estándar de la columna 'edad' del dataset edades_grupo.csv.",
+      "dataset": "edades_grupo.csv",
+      "ground_truth": {
+        "media": 28.0,
+        "mediana": 28.4,
+        "std": 6.4
+      },
+      "difficulty": "easy",
+      "tools_required": ["csv_reader", "python_repl"],
+      "evaluation": {
+        "method": "compare_numeric_dict",
+        "field_mappings": {
+          "media": "media",
+          "mediana": "mediana",
+          "std": "std"
+        }
+      }
+    },
+    {
+      "id": "task_002",
+      "title": "Análisis de correlación",
+      "description": "Calcula el coeficiente de correlación de Pearson y el p-valor entre 'horas_ejercicio' y 'presion_sistolica' del dataset salud_habitos.csv. Determina si la correlación es estadísticamente significativa (p < 0.05).",
+      "dataset": "salud_habitos.csv",
+      "ground_truth": {
+        "coef_correlacion": -0.93,
+        "p_valor": 0.0,
+        "significativa": true
+      },
+      "difficulty": "medium",
+      "tools_required": ["csv_reader", "python_repl"],
+      "evaluation": {
+        "method": "compare_numeric_dict",
+        "field_mappings": {
+          "coef_correlacion": "coef_correlacion",
+          "p_valor": "p_valor",
+          "significativa": "significativa"
+        }
+      }
+    },
+    {
+      "id": "task_003",
+      "title": "Agregación por grupo (GROUP BY)",
+      "description": "Agrupa el dataset ventas_regionales.csv por 'region' y encuentra la región con el mayor promedio de ventas.",
+      "dataset": "ventas_regionales.csv",
+      "ground_truth": {
+        "region_mayor_media": "Norte"
+      },
+      "difficulty": "easy",
+      "tools_required": ["csv_reader", "python_repl"],
+      "evaluation": {
+        "method": "compare_string",
+        "field_mappings": {
+          "region_mayor_media": "region_mayor_media"
+        }
+      }
+    },
+    {
+      "id": "task_004",
+      "title": "Prueba t de Student (tratamiento vs control)",
+      "description": "Realiza una prueba t de Student para muestras independientes comparando la columna 'resultado' entre los grupos 'tratamiento' y 'control' del dataset tratamiento_control.csv. Reporta el estadístico t, el p-valor y si la diferencia es significativa (p < 0.05).",
+      "dataset": "tratamiento_control.csv",
+      "ground_truth": {
+        "t_statistic": 2.32,
+        "p_value": 0.023,
+        "significant": true
+      },
+      "difficulty": "medium",
+      "tools_required": ["csv_reader", "python_repl"],
+      "evaluation": {
+        "method": "compare_numeric_dict",
+        "field_mappings": {
+          "t_statistic": "t_statistic",
+          "p_value": "p_value",
+          "significant": "significant"
+        }
+      }
+    },
+    {
+      "id": "task_005",
+      "title": "Análisis exploratorio de datos climáticos",
+      "description": "Analiza el dataset datos_climaticos.csv. Calcula la correlación entre 'temperatura' y 'humedad', identifica la estación con la temperatura media más alta, y reporta la temperatura media de esa estación.",
+      "dataset": "datos_climaticos.csv",
+      "ground_truth": {
+        "correlacion": -0.57,
+        "estacion_mas_calida": "Verano",
+        "media_temperatura_verano": 30.9
+      },
+      "difficulty": "hard",
+      "tools_required": ["csv_reader", "python_repl"],
+      "evaluation": {
+        "method": "compare_numeric_dict",
+        "field_mappings": {
+          "correlacion": "correlacion",
+          "estacion_mas_calida": "estacion_mas_calida",
+          "media_temperatura_verano": "media_temperatura_verano"
+        }
+      }
+    }
+  ]
+}

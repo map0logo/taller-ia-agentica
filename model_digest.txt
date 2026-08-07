@@ -1,0 +1,8 @@
+Modelo: qwen3:8b
+NAME             ID              SIZE      MODIFIED    
+ornith:9b-16k    cc9c5c72c2dd    5.6 GB    6 days ago     
+ornith:9b-32k    e214895a1657    5.6 GB    6 days ago     
+ornith:9b        a75697c14589    5.6 GB    8 days ago     
+qwen3:8b         500a1f067a9f    5.2 GB    3 weeks ago    
+
+Fecha: 2026-08-06 20:50:53.549909
